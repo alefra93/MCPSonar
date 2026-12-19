@@ -3,6 +3,12 @@
 All notable changes to MCPSonar. Versions follow [SemVer](https://semver.org/); each release
 is a Git tag `vX.Y.Z`, which is also how the GitHub Action is pinned.
 
+## [Unreleased]
+
+### Changed
+- CI tests Python 3.14 and 3.15 on Linux, and the package declares support for them
+  (the Docker image is moving to `python:3.15-slim`).
+
 ## [0.9.1] — 2026-11-04
 
 No change to the code.
